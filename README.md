@@ -123,14 +123,9 @@ Drag-and-drop HR workflow builder with node-based flows and typed state.
 
 ---
 
-### `> git log --stats`
+### `> git log --graph`
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ashbruh22&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=7c3aed&count_private=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashbruh22&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=Ashbruh22&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" alt="Streak"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashbruh22/Ashbruh22/output/snake-dark.svg"/>
