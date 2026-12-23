@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0d1117,55:1a1b27,100:7c3aed&text=Ashriwad%20Behera&fontColor=e6edf3&fontSize=50&fontAlignY=36&desc=Applied%20AI%2FML%20%C2%B7%20Full-Stack%20Engineering&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Ashriwad Behera"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0d1117,55:1a1b27,100:7c3aed&text=Ashriwad%20Behera&fontColor=e6edf3&fontSize=50&fontAlignY=36&desc=Applied%20AI%2FML%20%C2%B7%20Forward%20Deployed%20Engineering&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Ashriwad Behera"/>
 
 <a href="https://github.com/Ashbruh22">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=I+build+AI+systems+that+ship+to+production;RAG+%C2%B7+Agents+%C2%B7+MCP+%C2%B7+Explainable+ML;Final-year+CSE+(AI+%26+ML)+%40+SRM+IST+%E2%80%94+Class+of+2027" alt="Typing intro"/>
@@ -11,7 +11,7 @@
 <a href="https://portfoliowebsite-three-blush.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=a78bfa" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/ashriwad-behera"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=a78bfa" alt="LinkedIn"/></a>
 <a href="mailto:ashriwad.behera@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=a78bfa" alt="Email"/></a>
-<img src="https://img.shields.io/badge/Open%20to-AI%2FML%20%C2%B7%20Full--Stack%20roles-7c3aed?style=for-the-badge" alt="Open to roles"/>
+<img src="https://img.shields.io/badge/Open%20to%20work-AI%20%C2%B7%20Forward%20Deployed%20Engineer%20roles-7c3aed?style=for-the-badge" alt="Open to work: AI and Forward Deployed Engineer roles"/>
 
 </div>
 
@@ -21,13 +21,13 @@
 
 ```python
 class Ashriwad:
-    role        = "Applied AI/ML & Full-Stack Engineer"
+    role        = "Applied AI/ML Engineer"
     education   = "B.Tech CSE (AI & ML) @ SRM IST, Chennai  ·  Class of 2027"
     experience  = ["Backend Developer Intern @ RideABit",
                    "AI/ML & Product Engineering Intern @ Happiest Minds Technologies"]
     builds      = ["RAG & LLM systems", "Agentic workflows + MCP servers",
                    "Explainable ML pipelines", "Production backends & data infra"]
-    looking_for = "Internships & 2027 new-grad roles — AI/ML & Full-Stack"
+    looking_for = "Internships & 2027 new-grad roles — AI/ML & Forward Deployed Engineer (FDE)"
 ```
 
 ---
@@ -139,7 +139,7 @@ Drag-and-drop HR workflow builder with node-based flows and typed state.
 
 <div align="center">
 
-<sub>Currently building VaultRAG · Open to internships and 2027 new-grad roles · Bengaluru / Chennai / Remote</sub>
+<sub>Currently building VaultRAG · Open to work: AI and FDE internships and 2027 new-grad roles · Bengaluru / Chennai / Remote</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7c3aed,45:1a1b27,100:0d1117&section=footer" width="100%" alt=""/>
 
